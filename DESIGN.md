@@ -53,9 +53,13 @@ scrolls infinitely. All guarded by `prefers-reduced-motion`.
 
 ## Content rules (compliance, do not regress)
 
-- Listings first. Capital raising is always the **issuer's own self-directed
-  offering**; the desk works on the **administrative side** only. Never "we
-  raise", "market the raise", or desk-led fundraising language.
+- Listings first. The standing term is **"issuer-driven offering(s)"** (user,
+  2026-12-27): use it wherever offering or fundraising language appears; the
+  desk works on the **administrative side** only. Never "we raise", "market
+  the raise", or desk-led fundraising language. Exception: historical
+  broker-dealer copy (Prudential 1994-98, Adamson Brothers BD 1998-2007) keeps
+  its accurate past-tense "public offerings / raising capital" wording — those
+  were not issuer-driven, per the user.
 - Never present-tense "practices U.S. securities law"; U.S. legal matters are
   in co-counsel with U.S.-admitted securities attorneys.
 - `/record/` and `/record/longfin-statement/` are verbatim; canonicals point
