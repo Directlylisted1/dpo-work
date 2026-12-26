@@ -261,7 +261,7 @@ $BODY
 </html>
 """)
 
-VERSION = '1'
+VERSION = '2'
 
 
 def nav_html(active):
