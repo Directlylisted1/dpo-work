@@ -18,13 +18,13 @@ KEYWORDS = open(os.path.join(ROOT, 'tools', 'keywords.txt'), encoding='utf-8-sig
 PAGES = [
     dict(slug='', file='index.html', nav='home',
          title='DPO.WORK — Direct Public Offerings | NASDAQ & NYSE Direct Listings, Reg A+, Reg D, ELOC',
-         desc='DPO.WORK — the direct public offering desk. Go public without an IPO: direct listings on NASDAQ and NYSE, Regulation A+ raises up to $75M, Reg D private placements, and ELOCs up to $350M — one desk, led by listing advisor Andy Altahawi with U.S.-admitted securities attorneys in co-counsel.'),
+         desc='DPO.WORK — the direct public offering desk. Go public without an IPO: direct listings on NASDAQ and NYSE, with administrative facilitation of issuer self-directed offerings (Regulation A+ up to $75M, Reg D private placements, ELOCs up to $350M). Led by listing advisor Andy Altahawi with U.S.-admitted securities attorneys in co-counsel.'),
     dict(slug='direct-listings', file='direct-listings.html', nav='direct-listings',
          title='Direct Listings — NASDAQ & NYSE | DPO.WORK',
-         desc='Direct listings on NASDAQ and NYSE: going public without an IPO. Market-set pricing, no lock-up, no underwriting discount. NASDAQ and NYSE direct listing requirements, OTC uplistings, and pairing the listing with a Regulation A+ raise or ELOC.'),
+         desc='Direct listings on NASDAQ and NYSE: going public without an IPO. Market-set pricing, no lock-up, no underwriting discount. NASDAQ and NYSE direct listing requirements, OTC uplistings, and pairing the listing with an issuer-directed Regulation A+ offering or ELOC.'),
     dict(slug='ways-to-raise', file='ways-to-raise.html', nav='ways-to-raise',
-         title='Ways to Raise — Reg A+, Reg D, S-1 & ELOC | DPO.WORK',
-         desc='Every way to raise on one desk: Regulation A+ Tier 2 mini-IPO up to $75M, Reg D 506(b)/506(c) private placements, S-1 registration, Regulation S offshore tranches, and equity lines of credit (ELOC) of $350M+. Five steps from first call to funds received.'),
+         title='Offering Paths: Reg A+, Reg D, S-1 & ELOC | DPO.WORK',
+         desc='The offering toolkit on one desk, administered for self-directed issuers: Regulation A+ Tier 2 up to $75M, Reg D 506(b)/506(c) private placements, S-1 registration, Regulation S offshore tranches, and equity lines of credit (ELOC) of $350M+. Five steps from first call to the opening bell.'),
     dict(slug='about', file='about.html', nav='about',
          title='About Andy Altahawi | DPO.WORK',
          desc='Andy Altahawi — listing advisor. International attorney (Cairo University Law School 1986, bar admission 1988; Ph.D. in Finance, University of Szeged); SVP, Investment Banking at Prudential Securities 1994–1998; founder of Adamson Brothers, the SEC/FINRA broker-dealer (CRD #46684) he led 1998–2007 with no customer complaints or FINRA/NASD citations. Listing advisory and consultancy today, in co-counsel with U.S.-admitted securities attorneys.'),
@@ -45,10 +45,10 @@ PAGES = [
          desc='Gallery — photos of Andy Altahawi: the NYSE opening bell, Wall Street, the NASDAQ MarketSite, the Dubai cross-border desk, and more, with a description under each, plus the official DPO WORKS brand marks.'),
     dict(slug='sitemap', file='sitemap.html', nav='',
          title='Sitemap | DPO.WORK',
-         desc='Sitemap of dpo.work — every page on the direct public offering desk in one place: direct listings, ways to raise, the Andy Altahawi profile and gallery, the regulatory record, and contact.'),
+         desc='Sitemap of dpo.work — every page on the direct public offering desk in one place: direct listings, offering paths, the Andy Altahawi profile and gallery, the regulatory record, and contact.'),
     dict(slug='contact', file='contact.html', nav='contact',
          title='Contact the Desk | DPO.WORK',
-         desc='Contact the DPO.WORK desk for a confidential conversation about a NASDAQ or NYSE direct listing, a Regulation A+ or Reg D raise, or an ELOC. Email info@directlylisted.com or WhatsApp +1 949-529-2500.'),
+         desc='Contact the DPO.WORK desk for a confidential conversation about a NASDAQ or NYSE direct listing, a self-directed Regulation A+ or Reg D offering, or an ELOC. Email info@directlylisted.com or WhatsApp +1 949-529-2500.'),
 ]
 
 # ---------------------------------------------------------------- FAQ (JSON-LD + llms.txt)
@@ -113,7 +113,7 @@ def json_ld():
             {
                 "@type": "Service", "@id": HOME + "#service",
                 "name": "DPO.WORK — Direct Public Offering Advisory",
-                "description": "Direct public offering desk of Adamson Brothers Corp.: direct listings on NASDAQ and NYSE, Regulation A+ public raises, Reg D private placements, S-1 registration support, and equity lines of credit — listing advisory and consultancy coordinated with U.S.-admitted securities attorneys in co-counsel.",
+                "description": "Direct public offering desk of Adamson Brothers Corp.: listing advisory for NASDAQ and NYSE direct listings, with administrative facilitation of issuer self-directed offerings (Regulation A+, Reg D, S-1, ELOC), coordinated with U.S.-admitted securities attorneys in co-counsel.",
                 "url": HOME,
                 "provider": {"@id": HOME + "#org"},
                 "areaServed": [{"@type": "Country", "name": "United States"},
@@ -140,7 +140,7 @@ def json_ld():
 
 NAV_ITEMS = [
     ('direct-listings', '/direct-listings/', 'Direct Listings'),
-    ('ways-to-raise', '/ways-to-raise/', 'Ways to Raise'),
+    ('ways-to-raise', '/ways-to-raise/', 'Offering Paths'),
     ('about', '/about/', 'About'),
     ('record', '/record/', 'Record'),
     ('sec-comments', '/sec-comments/', 'SEC Comments'),
@@ -182,7 +182,7 @@ SHELL = Template("""<!doctype html>
 <body class="$BODYCLASS">
 <a class="skip-link" href="#main">Skip to content</a>
 
-<div class="herring" aria-hidden="true"><span>This announcement appears as a matter of record only &middot; DPO.WORK &middot; The Direct Public Offering Desk</span></div>
+<div class="herring" aria-hidden="true"><span>DPO.WORK &middot; The Direct Public Offering Desk &middot; NASDAQ &amp; NYSE Direct Listings &middot; Reg A+ &middot; Reg D &middot; ELOC</span></div>
 
 <header class="masthead">
   <div class="wrap masthead-row">
@@ -212,13 +212,13 @@ $BODY
     <div class="footer-grid">
       <div class="footer-about">
         <p class="footer-brand">DPO<span class="red">.</span>WORK</p>
-        <p>The direct public offering desk of Adamson Brothers Corp. — one coordinated path from a private Reg D round to a Regulation A+ public raise to ringing the bell on NASDAQ or NYSE, led by listing advisor Andy Altahawi with U.S.-admitted securities attorneys in co-counsel.</p>
+        <p>The direct public offering desk of Adamson Brothers Corp.: listing advisory for NASDAQ and NYSE direct listings, with the administration of issuer self-directed offerings facilitated around them, led by listing advisor Andy Altahawi with U.S.-admitted securities attorneys in co-counsel.</p>
       </div>
       <nav aria-label="The work">
         <h4>The Work</h4>
         <ul>
           <li><a href="/direct-listings/">Direct Listings — NASDAQ &amp; NYSE</a></li>
-          <li><a href="/ways-to-raise/">Ways to Raise — Reg A+, Reg D, ELOC</a></li>
+          <li><a href="/ways-to-raise/">Offering Paths: Reg A+, Reg D, ELOC</a></li>
           <li><a href="/about/">About</a></li>
           <li><a href="https://www.directlylisted.com">The Platform — directlylisted.com</a></li>
         </ul>
@@ -261,7 +261,7 @@ $BODY
 </html>
 """)
 
-VERSION = '2'
+VERSION = '3'
 
 
 def nav_html(active):
@@ -322,14 +322,14 @@ def build_llms():
     faq = ''.join(f'### {q}\n{a}\n\n' for q, a in FAQ)
     txt = ("# DPO.WORK — Direct Public Offerings\n\n"
            "> The direct public offering desk of Adamson Brothers Corp.: direct listings on NASDAQ and NYSE, "
-           "Regulation A+ public raises (up to $75M), Reg D 506(b)/506(c) private placements, S-1 registration "
+           "with administrative facilitation of issuer self-directed offerings: Regulation A+ (up to $75M), Reg D 506(b)/506(c) private placements, S-1 registration "
            "support, Regulation S offshore tranches, and equity lines of credit (ELOC, $350M+). Led by listing "
            "advisor Andy Altahawi — an international non-U.S. attorney; U.S. legal matters are handled in "
            "co-counsel with U.S.-admitted securities attorneys. Contact: info@directlylisted.com, WhatsApp +1 949-529-2500.\n\n"
            "## Pages\n\n"
-           f"- [Home]({HOME}): what the desk does and how a raise runs, first call to funds\n"
+           f"- [Home]({HOME}): what the desk does and how a listing runs, first call to the opening bell\n"
            f"- [Direct Listings]({HOME}direct-listings/): NASDAQ and NYSE direct listing requirements and process\n"
-           f"- [Ways to Raise]({HOME}ways-to-raise/): Reg A+, Reg D, S-1, Reg S, and ELOC compared\n"
+           f"- [Offering Paths]({HOME}ways-to-raise/): Reg A+, Reg D, S-1, Reg S, and ELOC compared\n"
            f"- [Andy Altahawi]({HOME}about/): profile — law degree 1986, bar admission 1988, Ph.D. in finance (University of Szeged); Prudential Securities SVP 1994–1998; Adamson Brothers investment bank 1998–2007, advisory since\n"
            f"- [Gallery]({HOME}gallery/): photos of Andy Altahawi with descriptions\n"
            f"- [Record & Regulatory History]({HOME}record/): the published record, from primary sources (canonical: https://andyaltahawi.com/record/)\n"

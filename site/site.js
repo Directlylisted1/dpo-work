@@ -56,30 +56,6 @@
     });
   }
 
-  /* hero tombstone: strike the syndicate, stamp the direct listing */
-  var plate = document.getElementById('hero-plate');
-  if (plate) {
-    var items = plate.querySelectorAll('.syn-list li');
-    var stamp = plate.querySelector('.plate-stamp');
-    function run() {
-      items.forEach(function (li, i) {
-        setTimeout(function () { li.classList.add('struck'); }, i * 380);
-      });
-      setTimeout(function () { if (stamp) stamp.classList.add('stamped'); }, items.length * 380 + 300);
-    }
-    if (reduced) {
-      items.forEach(function (li) { li.classList.add('struck'); });
-      if (stamp) stamp.classList.add('stamped');
-    } else {
-      setTimeout(run, 1600);
-      plate.addEventListener('click', function () {
-        items.forEach(function (li) { li.classList.remove('struck'); });
-        if (stamp) stamp.classList.remove('stamped');
-        setTimeout(run, 350);
-      });
-    }
-  }
-
   /* photo fader */
   document.querySelectorAll('[data-fader]').forEach(function (fader) {
     var imgs = fader.querySelectorAll('img');

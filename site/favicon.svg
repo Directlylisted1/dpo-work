@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#f5f1e6"/>
-  <rect x="3" y="3" width="58" height="58" fill="none" stroke="#171310" stroke-width="3"/>
-  <rect x="9" y="9" width="46" height="46" fill="none" stroke="#171310" stroke-width="1.5"/>
-  <text x="29" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="36" text-anchor="middle" fill="#171310">D</text>
-  <circle cx="47" cy="42" r="3.4" fill="#a3271a"/>
+  <rect width="64" height="64" fill="#0b0b0c"/>
+  <text x="28" y="46" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" text-anchor="middle" fill="#ffffff">D</text>
+  <circle cx="49" cy="43" r="4.5" fill="#2642ff"/>
 </svg>
