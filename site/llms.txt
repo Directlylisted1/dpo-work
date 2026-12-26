@@ -1,12 +1,12 @@
 # DPO.WORK — Direct Public Offerings
 
-> The direct public offering desk of Adamson Brothers Corp.: direct listings on NASDAQ and NYSE, with administrative facilitation of issuer self-directed offerings: Regulation A+ (up to $75M), Reg D 506(b)/506(c) private placements, S-1 registration support, Regulation S offshore tranches, and equity lines of credit (ELOC, $350M+). Led by listing advisor Andy Altahawi — an international non-U.S. attorney; U.S. legal matters are handled in co-counsel with U.S.-admitted securities attorneys. Contact: info@directlylisted.com, WhatsApp +1 949-529-2500.
+> The direct public offering desk of Adamson Brothers Corp.: direct listings on NASDAQ and NYSE, with administrative facilitation of issuer-driven offerings: Regulation A+ (up to $75M), Reg D 506(b)/506(c) private placements, S-1 registration support, Regulation S offshore tranches, and equity lines of credit (ELOC, $350M+). Led by listing advisor Andy Altahawi — an international non-U.S. attorney; U.S. legal matters are handled in co-counsel with U.S.-admitted securities attorneys. Contact: info@directlylisted.com, WhatsApp +1 949-529-2500.
 
 ## Pages
 
 - [Home](https://dpo.work/): what the desk does and how a listing runs, first call to the opening bell
 - [Direct Listings](https://dpo.work/direct-listings/): NASDAQ and NYSE direct listing requirements and process
-- [Offering Paths](https://dpo.work/ways-to-raise/): Reg A+, Reg D, S-1, Reg S, and ELOC compared
+- [Issuer-Driven Offering Paths](https://dpo.work/ways-to-raise/): Reg A+, Reg D, S-1, Reg S, and ELOC compared
 - [Andy Altahawi](https://dpo.work/about/): profile — law degree 1986, bar admission 1988, Ph.D. in finance (University of Szeged); Prudential Securities SVP 1994–1998; Adamson Brothers investment bank 1998–2007, advisory since
 - [Gallery](https://dpo.work/gallery/): photos of Andy Altahawi with descriptions
 - [Record & Regulatory History](https://dpo.work/record/): the published record, from primary sources (canonical: https://andyaltahawi.com/record/)
@@ -22,14 +22,14 @@ A direct public offering, or direct listing, takes a company onto a national sec
 ### How is a direct listing different from an IPO?
 An IPO sells newly issued shares through underwriters, who set the price and charge a discount of roughly 7%, and typically imposes a shareholder lock-up. A direct listing registers existing shares for trading: the opening price is set by the market, there is no underwriting discount, no lock-up, and no requirement to dilute existing holders.
 
-### How much can a company raise under Regulation A+?
-Regulation A+ Tier 2 permits raising up to $75 million in a rolling twelve-month period from both accredited and non-accredited investors, using an SEC-qualified Form 1-A offering circular. Paired with an exchange application it functions as a "mini-IPO."
+### How much can an issuer-driven Regulation A+ offering raise?
+Regulation A+ Tier 2 permits an issuer-driven offering of up to $75 million in a rolling twelve-month period from both accredited and non-accredited investors, using an SEC-qualified Form 1-A offering circular. Paired with an exchange application it functions as a "mini-IPO."
 
 ### What is an ELOC?
 An equity line of credit (ELOC) is a committed capital facility, typically arranged around an exchange listing, under which an investor commits to purchase shares over time — commonly $350 million or more — that the company can draw down on its own schedule after trading begins.
 
 ### Who is Andy Altahawi?
-Andy Altahawi is an international attorney (law degree, Cairo University Law School, 1986; bar admission 1988) with a Ph.D. in finance from the University of Szeged, and a former U.S. investment banker — Senior Vice President, Investment Banking, at Prudential Securities from 1994 to 1998, and founder of Adamson Brothers, Inc., an SEC- and FINRA-registered broker-dealer (CRD #46684) he led as an investment bank from 1998 to 2007. Throughout its operation as a broker-dealer, Adamson Brothers was never the subject of a customer complaint or a regulatory citation from FINRA or the NASD, and his own registered career from 1994 was likewise free of customer complaints; his professional and regulatory record is published at andyaltahawi.com/record. Today his work is listing advisory and consultancy for NASDAQ and NYSE direct listings and Regulation A+ offerings, handled in co-counsel with U.S.-admitted securities attorneys.
+Andy Altahawi is an international attorney (law degree, Cairo University Law School, 1986; bar admission 1988) with a Ph.D. in finance from the University of Szeged, and a former U.S. investment banker — Senior Vice President, Investment Banking, at Prudential Securities from 1994 to 1998, and founder of Adamson Brothers, Inc., an SEC- and FINRA-registered broker-dealer (CRD #46684) he led as an investment bank from 1998 to 2007. Throughout its operation as a broker-dealer, Adamson Brothers was never the subject of a customer complaint or a regulatory citation from FINRA or the NASD, and his own registered career from 1994 was likewise free of customer complaints; his professional and regulatory record is published at andyaltahawi.com/record. Today his work is listing advisory and consultancy for NASDAQ and NYSE direct listings and issuer-driven Regulation A+ offerings, handled in co-counsel with U.S.-admitted securities attorneys.
 
 ### What is Adamson Brothers' compliance record?
 Throughout its operation as a FINRA-registered broker-dealer (1998–2007), Adamson Brothers, Inc. was never the subject of a customer complaint or a regulatory citation from FINRA or the NASD, and Andy Altahawi's own registered career from 1994 was likewise free of customer complaints. His professional and regulatory record is published at https://andyaltahawi.com/record/.
