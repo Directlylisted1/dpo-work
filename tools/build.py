@@ -60,7 +60,7 @@ FAQ = [
     ("How much can an issuer-driven Regulation A+ offering raise?",
      'Regulation A+ Tier 2 permits an issuer-driven offering of up to $75 million in a rolling twelve-month period from both accredited and non-accredited investors, using an SEC-qualified Form 1-A offering circular. Paired with an exchange application it functions as a "mini-IPO."'),
     ("What is an ELOC?",
-     "An equity line of credit (ELOC) is a committed capital facility, typically arranged around an exchange listing, under which an investor commits to purchase shares over time — commonly $350 million or more — that the company can draw down on its own schedule after trading begins."),
+     "An equity line of credit (ELOC) is an issuer-driven committed capital facility, typically arranged around an exchange listing. The desk structures the facility and refers it to a non-affiliated institutional investor, which commits to purchase shares over time — commonly $350 million or more — that the company can draw down on its own schedule after trading begins."),
     ("Who is Andy Altahawi?",
      "Andy Altahawi is an international attorney (law degree, Cairo University Law School, 1986; bar admission 1988) with a Ph.D. in finance from the University of Szeged, and a former U.S. investment banker — Senior Vice President, Investment Banking, at Prudential Securities from 1994 to 1998, and founder of Adamson Brothers, Inc., an SEC- and FINRA-registered broker-dealer (CRD #46684) he led as an investment bank from 1998 to 2007. Throughout its operation as a broker-dealer, Adamson Brothers was never the subject of a customer complaint or a regulatory citation from FINRA or the NASD, and his own registered career from 1994 was likewise free of customer complaints; his professional and regulatory record is published at andyaltahawi.com/record. Today his work is listing advisory and consultancy for NASDAQ and NYSE direct listings and issuer-driven Regulation A+ offerings, handled in co-counsel with U.S.-admitted securities attorneys."),
 ]
@@ -122,7 +122,7 @@ def json_ld():
                     "Direct Public Offerings", "NASDAQ Direct Listings", "NYSE Direct Listings",
                     "Issuer-Driven Regulation A+ Offerings", "Mini-IPO Advisory", "Reg D 506(b) Private Placements",
                     "Reg D 506(c) Private Placements", "Issuer-Driven Regulation S Offshore Offerings",
-                    "S-1 Registration Support", "Equity Lines of Credit (ELOC)",
+                    "S-1 Registration Support", "Issuer-Driven Equity Lines of Credit (ELOC)",
                     "OTC Uplistings", "Listing Readiness Assessment",
                 ],
             },
