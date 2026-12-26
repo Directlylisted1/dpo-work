@@ -1,0 +1,7 @@
+*.zip
+_backup_*/
+preview/
+dpo-work/
+brand-assets/
+LAUNCH-INSTRUCTIONS.md
+DIRECTION-BRIEF.md
